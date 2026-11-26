@@ -1,0 +1,94 @@
+.contenido {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  padding-top: 24px;
+  padding-bottom: 24px;
+  zoom: 0.6; /* escala la página para que quepan los 11 alumnos; baja a 0.5 si aún hace falta scroll */
+}
+
+.contenido h1 {
+  margin: 0;
+  font-size: 40px;
+  font-weight: 700;
+  color: #1a1a2e;
+}
+
+.boton {
+  padding: 16px 32px;
+  font-size: 18px;
+  font-weight: 500;
+  color: #ffffff;
+  background: #1d4ed8;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.boton:hover {
+  background: #1e40af;
+}
+
+.boton:focus-visible {
+  outline: 3px solid #1a1a2e;
+  outline-offset: 2px;
+}
+
+.mensaje {
+  margin: 0;
+  font-size: 18px;
+  color: #4b5563;
+}
+
+.lista {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tarjeta {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  width: 600px;
+  max-width: 90vw;
+  box-sizing: border-box;
+  padding: 16px;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+}
+
+.tarjeta img {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.textos {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  text-align: left;
+}
+
+.nombre {
+  font-size: 18px;
+  font-weight: 600;
+  color: #1a1a2e;
+}
+
+.fecha {
+  font-size: 16px;
+  color: #4b5563;
+}
+
+.email {
+  font-size: 16px;
+  color: #4b5563;
+}

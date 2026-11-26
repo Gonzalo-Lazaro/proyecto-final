@@ -1,0 +1,10 @@
+{
+  "name": "componentes-usuarios",
+  "version": "1.1.0",
+  "description": "Componentes React para cargar y mostrar usuarios",
+  "type": "module",
+  "main": "index.js",
+  "peerDependencies": {
+    "react": ">=18"
+  }
+}
