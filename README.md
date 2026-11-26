@@ -73,7 +73,7 @@ Después se abre http://localhost:5173/ y se pulsa **Mostrar usuarios**.
 
 ### 1. ¿Qué criterio de usabilidad o accesibilidad has aplicado en tu prototipo y por qué elegiste esos controles y colores?
 
-He aplicado sobre todo el contraste de los colores y que la acción principal se entienda a la primera. Puse un solo botón con el texto «Mostrar usuarios» porque lo único que se puede hacer es cargar la lista, y lo coloqué justo debajo del título para que sea lo primero que se ve. Usé texto oscuro sobre fondo claro y texto blanco sobre el botón azul, con un contraste por encima del 4,5:1 que pide WCAG AA. En el diseño los textos son de 16 px o más, y cada alumno tiene su tarjeta con el mismo orden (foto, nombre, fecha y email). Además añadí un mensaje antes de pulsar el botón, el texto alternativo en las fotos y un borde visible en el botón cuando se navega con el teclado.
+He aplicado todo el contraste de los colores y que la acción principal se entienda. He puesto un solo botón con el texto «Mostrar usuarios» porque lo único que se puede hacer es cargar la lista, y lo deje debajo del título para que sea lo primero que se ve. También puse un texto oscuro sobre fondo claro y texto blanco sobre el botón azul y cada alumno tiene su tarjeta con el mismo orden.
 
 ### 2. ¿Qué ocurre en tu código desde que pulsas el botón hasta que aparece la lista de usuarios?
 
