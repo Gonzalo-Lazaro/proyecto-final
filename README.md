@@ -4,6 +4,7 @@ He creado una aplicación que muestra la lista de los 11 alumnos de mi clase.
 Los datos los da una API que he hecho con Node.js y los enseña una página en la que usé React. 
 También diseñé el prototipo en Figma.
 
+![Resultado final](Imagenes/CargarUsuarios.png)
 ![Resultado final](Imagenes/Proyecto-Final.png)
 
 ## Prototipo en Figma
