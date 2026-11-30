@@ -5,7 +5,7 @@
   gap: 24px;
   padding-top: 24px;
   padding-bottom: 24px;
-  zoom: 0.6; /* escala la página para que quepan los 11 alumnos; baja a 0.5 si aún hace falta scroll */
+  zoom: 0.6;
 }
 
 .contenido h1 {

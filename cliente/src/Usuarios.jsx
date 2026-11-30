@@ -2,7 +2,7 @@ import './Usuarios.css';
 import { useCargaUsuarios, BotonCargar, ListaUsuarios } from 'componentes-usuarios';
 
 function Usuarios() {
-  // Hook del paquete: devuelve la lista y la función de carga
+  // Hook del paquete: Devuelve la lista y la función de carga
   const { usuarios, cargarUsuarios } = useCargaUsuarios();
 
   return (
